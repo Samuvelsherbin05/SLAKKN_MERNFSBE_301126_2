@@ -1,0 +1,13 @@
+<script>
+   let arr =[{course:"html",price:10000},{course:"js",price:20000},{course:"node",price:15000},{course:"mern",price:25000},{course:"css",price:20000}
+]
+
+ let totel=arr.reduce((a,value)=>{
+    return a+value.price 
+ },0)
+ let average = totel/arr.length
+ console.log("totel price:",totel);
+  console.log("average price:",average);
+ 
+
+</script>
